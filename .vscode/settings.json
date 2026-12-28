@@ -3,10 +3,6 @@
     "**/.sst": true
   },
   "task.allowAutomaticTasks": false,
-  "typescript.tsserver.experimental.enableProjectDiagnostics": true,
-  "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "typescript.preferences.importModuleSpecifier": "relative",
-  "typescript.tsdk": "node_modules/typescript/lib",
   "debug.openDebug": "neverOpen",
   "problems.autoReveal": true,
   "terminal.integrated.hideOnStartup": "always",
