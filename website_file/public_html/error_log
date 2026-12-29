@@ -1,0 +1,811 @@
+[21-Oct-2023 20:52:57 UTC] PHP Warning:  require(/home/epushtin/public_html/e_pushti/vendor/autoload.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:52:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/epushtin/public_html/e_pushti/vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:53:04 UTC] PHP Warning:  require(/home/epushtin/public_html/e_pushti/vendor/autoload.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:53:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/epushtin/public_html/e_pushti/vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:53:50 UTC] PHP Warning:  require(/home/epushtin/public_html/e_pushti/vendor/autoload.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:53:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/epushtin/public_html/e_pushti/vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:53:56 UTC] PHP Warning:  require(/home/epushtin/public_html/e_pushti/vendor/autoload.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:53:56 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/epushtin/public_html/e_pushti/vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:54:32 UTC] PHP Warning:  require(/home/epushtin/public_html/e_pushti/vendor/autoload.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:54:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/epushtin/public_html/e_pushti/vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:54:32 UTC] PHP Warning:  require(/home/epushtin/public_html/e_pushti/vendor/autoload.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:54:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/epushtin/public_html/e_pushti/vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:54:34 UTC] PHP Warning:  require(/home/epushtin/public_html/e_pushti/vendor/autoload.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:54:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/epushtin/public_html/e_pushti/vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:54:36 UTC] PHP Warning:  require(/home/epushtin/public_html/e_pushti/vendor/autoload.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:54:36 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/epushtin/public_html/e_pushti/vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:54:46 UTC] PHP Warning:  require(/home/epushtin/public_html/e_pushti/vendor/autoload.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:54:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/epushtin/public_html/e_pushti/vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:56:19 UTC] PHP Warning:  require(/home/epushtin/public_html/e_pushti/vendor/autoload.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:56:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/epushtin/public_html/e_pushti/vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:57:05 UTC] PHP Warning:  require(/home/epushtin/public_html/e_pushti/vendor/autoload.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:57:05 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/epushtin/public_html/e_pushti/vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:58:12 UTC] PHP Warning:  require(/home/epushtin/public_html/e_pushti/vendor/autoload.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/index.php on line 34
+[21-Oct-2023 20:58:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/epushtin/public_html/e_pushti/vendor/autoload.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/epushtin/public_html/index.php on line 34
+[03-Jan-2024 17:20:01 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Jan-2024 17:20:01 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Jan-2024 17:20:01 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[05-Feb-2024 05:11:51 UTC] PHP Fatal error:  Uncaught ErrorException: file_put_contents(): Write of 445 bytes failed with errno=122 Disk quota exceeded in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php:205
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/HandleExceptions.php(254): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError()
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->Illuminate\Foundation\Bootstrap\{closure}()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Filesystem/Filesystem.php(205): file_put_contents()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/View/Compilers/BladeCompiler.php(192): Illuminate\Filesystem\Filesystem->put()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/View/Engines/CompilerEngine.php(64): Illuminate\View\Compilers\BladeCompiler->compile()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/View/View.php(195): Illuminate\View\Engines\CompilerEngine->get()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src[03-Mar-2024 11:02:14 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 11:02:14 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 11:02:14 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[03-Mar-2024 11:24:44 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 11:24:44 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 11:24:44 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[03-Mar-2024 11:24:44 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 11:24:44 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 11:24:44 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[03-Mar-2024 13:07:42 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 13:07:42 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 13:07:42 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[03-Mar-2024 15:07:58 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 15:07:58 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 15:07:58 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[03-Mar-2024 17:58:55 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 17:58:55 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 17:58:55 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[03-Mar-2024 18:06:41 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 18:06:41 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 18:06:41 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[03-Mar-2024 18:06:42 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 18:06:42 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 18:06:42 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[03-Mar-2024 18:26:18 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 18:26:18 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 18:26:18 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[03-Mar-2024 20:35:44 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 20:35:44 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 20:35:44 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[03-Mar-2024 23:24:41 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 23:24:41 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[03-Mar-2024 23:24:41 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[04-Mar-2024 00:27:14 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 00:27:14 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 00:27:14 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[04-Mar-2024 00:53:08 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 00:53:08 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 00:53:08 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[04-Mar-2024 02:29:57 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 02:29:57 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 02:29:57 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[04-Mar-2024 02:30:58 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 02:30:58 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 02:30:58 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[04-Mar-2024 02:44:45 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 02:44:45 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 02:44:45 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[04-Mar-2024 03:14:52 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 03:14:52 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 03:14:52 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[04-Mar-2024 04:02:27 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 04:02:27 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 04:02:27 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[04-Mar-2024 04:09:50 UTC] PHP Warning:  include(/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php): Failed to open stream: No such file or directory in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 04:09:50 UTC] PHP Warning:  include(): Failed opening '/home/epushtin/public_html/e_pushti/vendor/composer/../../app/Http/Kernel.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php on line 582
+[04-Mar-2024 04:09:50 UTC] PHP Fatal error:  Uncaught ReflectionException: Class "App\Http\Kernel" does not exist in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:912
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(912): ReflectionClass->__construct()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#9 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#10 {main}
+
+Next Illuminate\Contracts\Container\BindingResolutionException: Target class [App\Http\Kernel] does not exist. in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php:914
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#1 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(297): Illuminate\Foundation\Application->resolve()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\Container\Container->Illuminate\Container\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(937): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(922): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/index.php(49): Illuminate\Foundation\Application->make()
+#9 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php on line 914
+[04-Jun-2024 20:07:30 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 20:52:28 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:07:06 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:42 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:42 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:42 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:42 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:42 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:42 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:42 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:42 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:42 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:42 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:43 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:43 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:43 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:43 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:43 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:43 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:43 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:43 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:43 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:12:43 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 21:48:45 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 22:07:11 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 22:52:58 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 23:07:11 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 23:58:57 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[04-Jun-2024 23:59:09 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 00:05:32 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 00:07:08 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 00:28:58 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 01:07:40 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 01:24:30 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 01:24:40 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 01:24:40 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 01:24:41 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 01:26:38 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 02:02:28 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 02:07:38 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 02:44:23 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 02:59:50 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 02:59:55 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 03:00:26 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 03:00:54 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 03:01:17 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 03:07:36 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 04:07:47 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 04:16:55 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[05-Jun-2024 04:17:20 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.1.0". You are running 7.4.33. in /home/epushtin/public_html/e_pushti/vendor/composer/platform_check.php on line 24
+[20-Dec-2026 09:40:09 UTC] PHP Warning:  Uncaught Error: Object of class UnwindExit could not be converted to string in /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Traits/Date.php:527
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(576): include()
+#1 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#2 /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Carbon.php(510): Composer\Autoload\ClassLoader->loadClass()
+#3 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(576): include('/home/epushtin/...')
+#4 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Support/Carbon.php(11): Composer\Autoload\ClassLoader->loadClass()
+#6 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(576): include('/home/epushtin/...')
+#7 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(139): Composer\Autoload\ClassLoader->loadClass()
+#9 /home/epushtin/public_html/index.php(52): Illuminate\Foundation\Http\Kernel->handle()
+#10 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Traits/Date.php on line 527
+[20-Dec-2026 09:40:09 UTC] PHP Fatal error:  During class fetch: Uncaught  in /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Traits/Date.php on line 527
+[20-Dec-2026 19:28:43 UTC] PHP Warning:  Uncaught Error: Object of class UnwindExit could not be converted to string in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php:26
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(576): include()
+#1 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Database/DatabaseServiceProvider.php(41): Composer\Autoload\ClassLoader->loadClass()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(788): Illuminate\Database\DatabaseServiceProvider->register()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/ProviderRepository.php(75): Illuminate\Foundation\Application->register()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(765): Illuminate\Foundation\ProviderRepository->load()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/RegisterProviders.php(17): Illuminate\Foundation\Application->registerConfiguredProviders()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(263): Illuminate\Foundation\Bootstrap\RegisterProviders->bootstrap()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(186): Illuminate\Foundation\Application->bootstrapWith()
+#9 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(170): Illuminate\Foundation\Http\Kernel->bootstrap()
+#10 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#11 /home/epushtin/public_html/index.php(52): Illuminate\Foundation\Http\Kernel->handle()
+#12 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php on line 26
+[20-Dec-2026 19:28:43 UTC] PHP Fatal error:  During class fetch: Uncaught  in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Model.php on line 26
+[20-Dec-2026 19:28:44 UTC] PHP Warning:  Uncaught Error: Object of class UnwindExit could not be converted to string in /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Traits/Date.php:527
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(576): include()
+#1 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#2 /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Carbon.php(510): Composer\Autoload\ClassLoader->loadClass()
+#3 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(576): include('/home/epushtin/...')
+#4 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Support/Carbon.php(11): Composer\Autoload\ClassLoader->loadClass()
+#6 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(576): include('/home/epushtin/...')
+#7 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(139): Composer\Autoload\ClassLoader->loadClass()
+#9 /home/epushtin/public_html/index.php(52): Illuminate\Foundation\Http\Kernel->handle()
+#10 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Traits/Date.php on line 527
+[20-Dec-2026 19:28:44 UTC] PHP Fatal error:  During class fetch: Uncaught  in /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Traits/Date.php on line 527
+[22-Dec-2026 11:21:47 UTC] PHP Warning:  Uncaught Error: Object of class UnwindExit could not be converted to string in /home/epushtin/public_html/e_pushti/vendor/symfony/translation/IdentityTranslator.php:23
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(576): include()
+#1 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#2 /home/epushtin/public_html/e_pushti/vendor/symfony/translation/Formatter/MessageFormatter.php(33): Composer\Autoload\ClassLoader->loadClass()
+#3 /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/MessageFormatter/MessageFormatterMapper.php(37): Symfony\Component\Translation\Formatter\MessageFormatter->__construct()
+#4 /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/AbstractTranslator.php(87): Carbon\MessageFormatter\MessageFormatterMapper->__construct()
+#5 /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/AbstractTranslator.php(75): Carbon\AbstractTranslator->__construct()
+#6 /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Traits/Localization.php(703): Carbon\AbstractTranslator::get()
+#7 /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Traits/Localization.php(740): Carbon\Carbon::translator()
+#8 /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Traits/Localization.php(494): Carbon\Carbon::getLocaleAwareTranslator()
+#9 /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Laravel/ServiceProvider.php(69): Carbon\Carbon::setLocale()
+#10 /home/epushtin/public_html/e_pushti/vendor/nesbot/carbon/src/Carbon/Laravel/ServiceProvider.php(45): Carbon\Laravel\ServiceProvider->updateLocale()
+#11 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Carbon\Laravel\ServiceProvider->boot()
+#12 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Util.php(41): Illuminate\Container\BoundMethod::Illuminate\Container\{closure}()
+#13 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(93): Illuminate\Container\Util::unwrapIfClosure()
+#14 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(37): Illuminate\Container\BoundMethod::callBoundMethod()
+#15 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(662): Illuminate\Container\BoundMethod::call()
+#16 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->call()
+#17 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1011): Illuminate\Foundation\Application->bootProvider()
+#18 [internal function]: Illuminate\Foundation\Application->Illuminate\Foundation\{closure}()
+#19 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1012): array_walk()
+#20 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/BootProviders.php(17): Illuminate\Foundation\Application->boot()
+#21 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(263): Illuminate\Foundation\Bootstrap\BootProviders->bootstrap()
+#22 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(186): Illuminate\Foundation\Application->bootstrapWith()
+#23 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(170): Illuminate\Foundation\Http\Kernel->bootstrap()
+#24 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#25 /home/epushtin/public_html/index.php(52): Illuminate\Foundation\Http\Kernel->handle()
+#26 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/symfony/translation/IdentityTranslator.php on line 23
+[22-Dec-2026 11:21:47 UTC] PHP Fatal error:  During class fetch: Uncaught  in /home/epushtin/public_html/e_pushti/vendor/symfony/translation/IdentityTranslator.php on line 23
+[26-Dec-2026 11:34:29 UTC] PHP Warning:  Uncaught Error: Object of class UnwindExit could not be converted to string in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/View/Compilers/BladeCompiler.php:15
+Stack trace:
+#0 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(576): include()
+#1 /home/epushtin/public_html/e_pushti/vendor/composer/ClassLoader.php(427): Composer\Autoload\{closure}()
+#2 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/View/ViewServiceProvider.php(96): Composer\Autoload\ClassLoader->loadClass()
+#3 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(908): Illuminate\View\ViewServiceProvider->Illuminate\View\{closure}()
+#4 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container->build()
+#5 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(957): Illuminate\Container\Container->resolve()
+#6 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application->resolve()
+#7 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(942): Illuminate\Container\Container->make()
+#8 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(1454): Illuminate\Foundation\Application->make()
+#9 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(237): Illuminate\Container\Container->offsetGet()
+#10 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(208): Illuminate\Support\Facades\Facade::resolveFacadeInstance()
+#11 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php(349): Illuminate\Support\Facades\Facade::getFacadeRoot()
+#12 /home/epushtin/public_html/e_pushti/vendor/php-flasher/flasher-laravel/FlasherServiceProvider.php(294): Illuminate\Support\Facades\Facade::__callStatic()
+#13 /home/epushtin/public_html/e_pushti/vendor/php-flasher/flasher-laravel/FlasherServiceProvider.php(59): Flasher\Laravel\FlasherServiceProvider->registerBladeDirective()
+#14 /home/epushtin/public_html/e_pushti/vendor/php-flasher/flasher-laravel/Support/ServiceProvider.php(42): Flasher\Laravel\FlasherServiceProvider->afterBoot()
+#15 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(36): Flasher\Laravel\Support\ServiceProvider->boot()
+#16 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Util.php(41): Illuminate\Container\BoundMethod::Illuminate\Container\{closure}()
+#17 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(93): Illuminate\Container\Util::unwrapIfClosure()
+#18 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php(37): Illuminate\Container\BoundMethod::callBoundMethod()
+#19 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Container/Container.php(662): Illuminate\Container\BoundMethod::call()
+#20 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1030): Illuminate\Container\Container->call()
+#21 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1011): Illuminate\Foundation\Application->bootProvider()
+#22 [internal function]: Illuminate\Foundation\Application->Illuminate\Foundation\{closure}()
+#23 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1012): array_walk()
+#24 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Bootstrap/BootProviders.php(17): Illuminate\Foundation\Application->boot()
+#25 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(263): Illuminate\Foundation\Bootstrap\BootProviders->bootstrap()
+#26 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(186): Illuminate\Foundation\Application->bootstrapWith()
+#27 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(170): Illuminate\Foundation\Http\Kernel->bootstrap()
+#28 /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(144): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#29 /home/epushtin/public_html/index.php(52): Illuminate\Foundation\Http\Kernel->handle()
+#30 {main}
+  thrown in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/View/Compilers/BladeCompiler.php on line 15
+[26-Dec-2026 11:34:29 UTC] PHP Fatal error:  During class fetch: Uncaught  in /home/epushtin/public_html/e_pushti/vendor/laravel/framework/src/Illuminate/View/Compilers/BladeCompiler.php on line 15

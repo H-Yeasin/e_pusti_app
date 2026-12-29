@@ -1,0 +1,22 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-4ed993c7.js",
+    "isEntry": true,
+    "src": "resources/css/app.css"
+  },
+  "resources/css/course.scss": {
+    "file": "assets/course-d67d7b18.css",
+    "isEntry": true,
+    "src": "resources/css/course.scss"
+  },
+  "resources/css/style.scss": {
+    "file": "assets/style-69eb584c.css",
+    "isEntry": true,
+    "src": "resources/css/style.scss"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-02317797.js",
+    "isEntry": true,
+    "src": "resources/js/app.js"
+  }
+}

@@ -45,5 +45,7 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 .gitignore
-/website_file
-.env
+website_file/public_html/storage
+website_file/public_html/e_pushti/storage
+config.bat
+node_modules
